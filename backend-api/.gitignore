@@ -1,0 +1,15 @@
+# Node modules and build
+node_modules/
+.expo/
+.expo-shared/
+
+# Environment and keys
+.env
+google-services.json
+serviceAccountKey.json
+
+# OS / Cache
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
