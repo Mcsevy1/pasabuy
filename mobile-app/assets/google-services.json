@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "962393638877",
+    "project_id": "pasabuy-10c5e",
+    "storage_bucket": "pasabuy-10c5e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:962393638877:android:7ab8b7d5e72a850439d834",
+        "android_client_info": {
+          "package_name": "com.pasabuy.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "962393638877-kse4mbdtsgcqcuqhuc4htak988vf771j.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDaX8VzJELl6W_h1wTPLv86DKPcFba8Nl8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "962393638877-kse4mbdtsgcqcuqhuc4htak988vf771j.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
